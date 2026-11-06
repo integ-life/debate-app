@@ -2,6 +2,16 @@
 <html lang="zh-CN">
   <head>
     <meta charset="UTF-8" />
+    <script>
+      // Restore GitHub Pages deep links before the existing HashRouter starts.
+      (function() {
+        if (window.location.pathname !== '/') return;
+        var route = new URLSearchParams(window.location.search).get('__integ_spa');
+        if (route && route.charAt(0) === '/' && route.charAt(1) !== '/' && route.indexOf('\\') === -1) {
+          window.history.replaceState(null, '', '/#' + route);
+        }
+      })();
+    </script>
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <meta name="theme-color" content="#350d36" />
     <link rel="manifest" href="./manifest.webmanifest" />
