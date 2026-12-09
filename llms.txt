@@ -10,7 +10,7 @@
 
 ## Connect an agent
 
-- MCP server: https://debate-api.integ.life/mcp
+- MCP server: https://chat-api.integ.life/mcp
 - ChatGPT: add the MCP server in developer mode and authorize with an Integ.Life account through OAuth (scope `integ-chat`); no token copy needed.
 - Codex / Claude Code: create a user-level token on the Settings page, then add the MCP server with that bearer token.
 
