@@ -12,8 +12,12 @@
         }
       })();
     </script>
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <meta name="theme-color" content="#350d36" />
+    <!-- viewport-fit=cover: env(safe-area-inset-*) takes real values; interactive-widget=resizes-content:
+         Android Chrome shrinks the layout viewport (and dvh) when the keyboard opens, so the
+         composer sits on the keyboard instead of under it (docs/mobile-design-2026-12-10.md §4). -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover, interactive-widget=resizes-content" />
+    <!-- White browser chrome to match the white phone theme (user decision 4, 2026-12-10). -->
+    <meta name="theme-color" content="#ffffff" />
     <link rel="manifest" href="./manifest.webmanifest" />
     <link rel="icon" href="./pwa/icon.svg" type="image/svg+xml" />
     <link rel="apple-touch-icon" href="./pwa/icon-192.png" />
@@ -53,8 +57,8 @@
       }
     </script>
     <style>#seo-static{color:#1d1d1f;max-width:1020px;margin:0 auto;padding:64px 24px;font:16px/1.6 system-ui,-apple-system,Segoe UI,sans-serif;animation:0s linear 1s both seo-static-in}@keyframes seo-static-in{0%{visibility:hidden}to{visibility:visible}}#seo-static h1{margin:8px 0 20px;font-size:clamp(2rem,6vw,3.4rem);line-height:1.1}#seo-static h2{margin:36px 0 8px;font-size:1.2rem}#seo-static h3{margin:0 0 4px;font-size:1rem}#seo-static .seo-eyebrow{letter-spacing:.2em;text-transform:uppercase;color:#1565a8;font-size:.75rem}#seo-static ul.seo-features{grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:20px;padding:0;list-style:none;display:grid}#seo-static dt{margin-top:14px;font-weight:600}#seo-static dd{margin:4px 0 0}#seo-static a{color:#1565a8}</style>
-  <script type="module" crossorigin src="./assets/index-DYuhCN78.js"></script>
-  <link rel="stylesheet" crossorigin href="./assets/index-BdOWDNhC.css">
+  <script type="module" crossorigin src="./assets/index-D6KJZsaO.js"></script>
+  <link rel="stylesheet" crossorigin href="./assets/index-9DJKPDD4.css">
 </head>
   <body>
     <div id="root">
