@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="80 120 352 272">
+  <!-- Android status-bar badge: only the alpha channel is used, so the two
+       arrows of the app icon are drawn as one solid white silhouette. -->
+  <path d="M139 220h181l-45-45 35-35 105 105-105 105-35-35 45-45H139v-50Z" fill="#fff"/>
+  <path d="M373 292H192l45 45-35 35L97 267l105-105 35 35-45 45h181v50Z" fill="#fff"/>
+</svg>
