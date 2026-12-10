@@ -2,9 +2,9 @@
   "schema": "integ.life/build-version/v1",
   "repository": "integ-life/integ-chat",
   "service": "chat.integ.life",
-  "version": "git-b0a86b7c974d",
-  "commit": "b0a86b7c974d74fa304516853ec78ca32ca99c95",
-  "builtAt": "2026-12-10T00:16:03.491Z",
+  "version": "git-5dd388fd03ba",
+  "commit": "5dd388fd03ba494d52254e67f42bc88cae400ea3",
+  "builtAt": "2026-12-10T00:31:00.779Z",
   "dirty": false,
   "uiVersion": "0.6.1"
 }
